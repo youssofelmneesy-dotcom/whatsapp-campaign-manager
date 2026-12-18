@@ -1,0 +1,31 @@
+{
+  "accounts": [
+    {
+      "id": "account_01",
+      "phone": "01515648658",
+      "enabled": true
+    },
+    {
+      "id": "account_02",
+      "phone": "01505821582",
+      "enabled": true
+    },
+    {
+      "id": "account_03",
+      "phone": "01515484525",
+      "enabled": true
+    },
+    {
+      "id": "account_04",
+      "phone": "01505921592",
+      "enabled": true
+    },
+    {
+      "id": "account_05",
+      "phone": "01515648647",
+      "enabled": true
+    }
+  ]
+}
+
+

@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS / IDE / OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Project sensitive / runtime data & sessions
+data/wa_profiles/
+data/wa_profile/
+data/input/
+data/results.xlsx
+data/rejected.xlsx
+data/campaign_image.jpg
+data/campaign_image.png
+data/campaign_image.jpeg
+*.log
