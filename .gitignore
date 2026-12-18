@@ -29,3 +29,4 @@ data/campaign_image.jpg
 data/campaign_image.png
 data/campaign_image.jpeg
 *.log
+data/failed.xlsx
